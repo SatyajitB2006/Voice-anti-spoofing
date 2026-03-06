@@ -1,0 +1,5 @@
+{
+  "name": "VoiceGuard",
+  "description": "AI-Powered Voice Anti-Spoofing Detection System",
+  "requestFramePermissions": ["microphone"]
+}
